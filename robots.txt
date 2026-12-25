@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sahilazad.vercel.app/sitemap.xml

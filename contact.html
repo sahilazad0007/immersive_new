@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Sahil Azad</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27><rect width=%2732%27 height=%2732%27 rx=%278%27 fill=%27%230e0b2e%27/><rect x=%2711%27 y=%2711%27 width=%2710%27 height=%2710%27 rx=%272%27 fill=%27%235cf2d6%27/></svg>">
+  <meta name="description" content="Get in touch with Sahil Azad.">
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem("theme")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light")}catch(e){}</script>
+<script>document.documentElement.dataset.theme="dark";document.documentElement.classList.add("imm")</script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;700&family=Manrope:wght@500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+<script src="immersive.js" defer></script>
+</head>
+<body data-page="contact">
+<main id="main" class="wrap inner-page split contact-layout">
+  <header>
+    <p class="eyebrow"><span class="status-dot"></span> CONTACT / INQUIRIES</p>
+    <h1>Let’s talk <span>data.</span></h1>
+    <p class="lead">Tell me what you’re trying to fix or build, and what a better outcome would look like.</p>
+   <ul class="direct-links" aria-label="Other ways to reach me">
+     <li>
+    <a href="mailto:sahilazad@zohomail.in" target="_blank" rel="noopener noreferrer">Email <span aria-hidden="true">↗</span></a>
+  </li>
+  <li>
+    <a href="https://www.linkedin.com/in/sahil-azad-64802a252/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+  </li>
+  <li>
+    <a href="https://github.com/sahilazad0007" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+  </li>
+    <li>
+    <a href="https://shorturl.at/rAhnJ" target="_blank" rel="noopener noreferrer">WhatsApp <span aria-hidden="true">↗</span></a>
+  </li>
+</ul>
+  </header>
+  <form class="contact-form" name="contact" method="POST">
+  <p hidden><label>Leave this field empty <input name="company-site" tabindex="-1" autocomplete="off"></label></p>
+  <label for="name">Your name</label><input id="name" name="name" autocomplete="name" required maxlength="120">
+  <label for="email">Your email</label><input id="email" name="email" type="email" autocomplete="email" required maxlength="254">
+  <label for="message">What do you need help with?</label><textarea id="message" name="message" rows="5" required maxlength="5000"></textarea>
+  <button class="button" type="submit">Send message <span aria-hidden="true">↗</span></button>
+  <p class="form-status" role="status" aria-live="polite"></p>
+</form>
+</main>
+</body>
+</html>
